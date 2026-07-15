@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- 新增同一套 holdout 下的四個開源繁中 humanizer EVO 比較，並公開 pairwise 方法與限制
+- 以 Higgsfield CLI／Recraft V4.1 製作主視覺、EVO infographic 與社群 meme
+- 重整 README 的安裝、定位、社群貢獻與 Tenten Skills 導流內容
+
 ## 0.15.0 - 2026-07-15
 
 - 以 `speak-human-tw` 為 baseline，融合 `shuorenhua-zh-tw` 的場景／scope 邊界與 `Better-Humanizer-zh-TW` 的出版語體觀念

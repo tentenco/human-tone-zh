@@ -74,6 +74,12 @@ The original `speak-human-tw` suite contains 26 SF cases that should change and 
 
 Both result files also passed deterministic structure checks: 40/40 coverage, all 26 SF cases marked for rewrite, and all 14 SNF outputs preserved exactly.
 
+## Open-source comparison
+
+The same final holdout was subsequently run against pinned copies of `shuorenhua-zh-tw` and `Better-Humanizer-zh-TW`. Human Tone scored 87.46 EVO, compared with 77.61 for the original Speak Human baseline, 75.53 for Shuorenhua and 74.24 for Better Humanizer. Because each candidate was judged in an independent pairwise batch, the full report preserves the actual baseline score for every pair and documents the comparison's specialized scope.
+
+See [Open-source humanizer comparison — EVO v1](oss-comparison-v1.md).
+
 ## Exclusions and corrections
 
 - Early development snapshots accidentally flattened `references/`. Those runs are excluded from every final claim.

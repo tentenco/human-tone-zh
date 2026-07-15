@@ -2,6 +2,7 @@
 ref/
 benchmarks/
 tenten-human-tone-tw-workspace/
+/assets/readme/generated/
 dist/
 *.pyc
 __pycache__/
