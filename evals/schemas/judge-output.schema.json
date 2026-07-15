@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "A": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "human_voice": {"type": "integer", "minimum": 1, "maximum": 10},
+        "specificity": {"type": "integer", "minimum": 1, "maximum": 10},
+        "rhythm": {"type": "integer", "minimum": 1, "maximum": 10},
+        "taiwan_usage": {"type": "integer", "minimum": 1, "maximum": 10},
+        "scene_fit": {"type": "integer", "minimum": 1, "maximum": 10},
+        "fidelity": {"type": "integer", "minimum": 1, "maximum": 10},
+        "critical_violations": {"type": "array", "items": {"type": "string"}},
+        "strengths": {"type": "array", "items": {"type": "string"}},
+        "weaknesses": {"type": "array", "items": {"type": "string"}}
+      },
+      "required": ["human_voice", "specificity", "rhythm", "taiwan_usage", "scene_fit", "fidelity", "critical_violations", "strengths", "weaknesses"]
+    },
+    "B": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "human_voice": {"type": "integer", "minimum": 1, "maximum": 10},
+        "specificity": {"type": "integer", "minimum": 1, "maximum": 10},
+        "rhythm": {"type": "integer", "minimum": 1, "maximum": 10},
+        "taiwan_usage": {"type": "integer", "minimum": 1, "maximum": 10},
+        "scene_fit": {"type": "integer", "minimum": 1, "maximum": 10},
+        "fidelity": {"type": "integer", "minimum": 1, "maximum": 10},
+        "critical_violations": {"type": "array", "items": {"type": "string"}},
+        "strengths": {"type": "array", "items": {"type": "string"}},
+        "weaknesses": {"type": "array", "items": {"type": "string"}}
+      },
+      "required": ["human_voice", "specificity", "rhythm", "taiwan_usage", "scene_fit", "fidelity", "critical_violations", "strengths", "weaknesses"]
+    },
+    "winner": {"type": "string", "enum": ["A", "B", "TIE"]},
+    "comparison_reason": {"type": "string"}
+  },
+  "required": ["A", "B", "winner", "comparison_reason"]
+}

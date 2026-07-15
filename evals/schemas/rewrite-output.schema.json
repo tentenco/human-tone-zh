@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "case_id": {"type": "string"},
+    "action": {"type": "string", "enum": ["rewrite", "preserve", "flag"]},
+    "final_text": {"type": "string"},
+    "uncertainties": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  },
+  "required": ["case_id", "action", "final_text", "uncertainties"]
+}
