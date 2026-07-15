@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme/hero.webp" alt="Human Tone zh-TW：把 AI 味刪掉，別把作者也刪掉" width="100%">
+  <img src="assets/readme/hero.webp" alt="Human Tone: Remove the AI varnish. Keep the author." width="100%">
 </p>
 
 <h1 align="center">Human Tone zh-TW</h1>
@@ -85,7 +85,7 @@ make package
 | 所有文章都變短句 | 按立場／事件／現在，或決策／影響／責任／補救來分段，不靠亂切句製造節奏 |
 
 <p align="center">
-  <img src="assets/readme/community-meme.webp" alt="AI 說完整，Human Tone 說寫得完整不等於寫得像人" width="100%">
+  <img src="assets/readme/community-meme.webp" alt="The copy is flawless. The author is missing." width="100%">
 </p>
 
 ## EVO Benchmark
@@ -99,7 +99,7 @@ EVO = 80% 盲評真人感與場景品質 + 20% 確定性保真檢查
 ```
 
 <p align="center">
-  <img src="assets/readme/evo-scoreboard.webp" alt="四個繁體中文 humanizer skill 的 EVO benchmark 分數" width="100%">
+  <img src="assets/readme/evo-scoreboard.webp" alt="Who sounds human? EVO benchmark across four Traditional Chinese humanizer skills." width="100%">
 </p>
 
 ### 同尺度比較
