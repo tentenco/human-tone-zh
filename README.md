@@ -85,7 +85,7 @@ make package
 | 所有文章都變短句 | 按立場／事件／現在，或決策／影響／責任／補救來分段，不靠亂切句製造節奏 |
 
 <p align="center">
-  <img src="assets/readme/community-meme.webp" alt="The copy is flawless. The author is missing." width="100%">
+  <img src="assets/readme/community-meme.webp" alt="Polish is not voice. Remove the varnish. Keep the author." width="100%">
 </p>
 
 ## EVO Benchmark
